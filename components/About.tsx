@@ -3,15 +3,15 @@
 import { motion } from 'framer-motion'
 
 const skills = [
-  { name: 'Swift / SwiftUI', level: 90 },
-  { name: 'Python', level: 85 },
+  { name: 'C++', level: 95 },
+  { name: 'Python', level: 90 },
+  { name: 'C', level: 90 },
   { name: 'JavaScript/TypeScript', level: 85 },
   { name: 'React / Next.js', level: 85 },
-  { name: 'C++', level: 80 },
   { name: 'Java', level: 80 },
-  { name: 'C', level: 75 },
   { name: 'React Native', level: 75 },
   { name: 'Node.js', level: 75 },
+  { name: 'Swift / SwiftUI', level: 70 },
   { name: 'SQL', level: 70 },
 ]
 
@@ -35,8 +35,7 @@ const About = () => {
           <p className="text-xl text-gray-600 max-w-3xl mx-auto">
             I'm currently interning at IBM as a Software Engineer on the z/Architecture
             team, building scalable applications and improving user experiences.
-            I'm also pursuing my Bachelor's degree in Computer Science at the University of 
-            Michigan. Please reach out if you have any questions!
+            Please reach out if you have any questions!
           </p>
         </motion.div>
 
@@ -92,16 +91,7 @@ const About = () => {
                 </a>
               </p>
               <p>
-                <span className="font-semibold">Education:</span> University of Michigan, College of Engineering
-              </p>
-              <p>
-                <span className="font-semibold">Degree:</span> B.S.E. in Computer Science
-              </p>
-              <p>
-                <span className="font-semibold">GPA:</span> 3.7/4.0
-              </p>
-              <p>
-                <span className="font-semibold">Location:</span> Ann Arbor, MI
+                <span className="font-semibold">Location:</span> Chicago, IL
               </p>
             </div>
           </motion.div>
@@ -150,7 +140,7 @@ const About = () => {
               <div className="flex justify-between items-start mb-4">
                 <div>
                   <h4 className="text-xl font-bold text-gray-900">
-                    Bachelor of Science in Computer Science
+                    B.S.E. in Computer Science
                   </h4>
                   <p className="text-primary-600 font-semibold">
                     University of Michigan
@@ -164,6 +154,7 @@ const About = () => {
               </p>
               <div className="grid md:grid-cols-2 gap-2 text-gray-600">
                 <p>• Operating Systems</p>
+                <p>• Distributed Systems</p>
                 <p>• Machine Learning</p>
                 <p>• Computer Architecture</p>
                 <p>• Data Structures and Algorithms</p>

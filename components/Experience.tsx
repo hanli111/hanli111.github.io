@@ -4,6 +4,15 @@ import { motion } from 'framer-motion'
 
 const experiences = [
   {
+    company: 'IBM',
+    position: 'Software Engineer Intern',
+    period: 'May 2026 - Aug. 2026',
+    location: 'Poughkeepsie, NY',
+    description: [
+      'Linux Kernel & Virtualization',
+    ],
+  },
+  {
     company: 'Isuzu',
     position: 'Software Engineer',
     period: 'Jan. 2026 - Present',
@@ -36,18 +45,6 @@ const experiences = [
       'Managed 18+ issues across sprints, fixing 5+ production bugs and shipping 3 new features that improved user adoption by 15%.',
       'Built 3 SwiftUI components and 2 ScrollView screens, reducing user onboarding friction and improving navigation completion rates by 25%.',
       'Coordinated with 4 developers and 2 designers, ensuring 100% of sprint deliverables were shipped on time.',
-    ],
-  },
-  {
-    company: 'Michigan Hackers',
-    position: 'iOS Developer',
-    period: 'Oct. 2024 - Apr. 2025',
-    location: 'Ann Arbor, MI',
-    description: [
-      'Developed an interview prep app adopted by 100+ UM students within the first semester.',
-      'Implemented personalized question history and advanced filters, cutting average search time by 30%.',
-      'Led backend integration with Python to support 200+ daily queries with under 1s latency.',
-      'Collaborated with 10 iOS devs and 4 designers, achieving a 95% feature completion rate before demo.',
     ],
   },
 ]
