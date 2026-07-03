@@ -33,7 +33,7 @@ const About = () => {
             About Me
           </h2>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-            I'm currently interning at IBM as a Software Engineer on the z/Architecture
+            I'm currently interning at IBM as a Software Engineer on the KVM
             team, building scalable applications and improving user experiences.
             Please reach out if you have any questions!
           </p>
@@ -143,7 +143,7 @@ const About = () => {
                     B.S.E. in Computer Science
                   </h4>
                   <p className="text-primary-600 font-semibold">
-                    University of Michigan
+                    University of Michigan, College of Engineering
                   </p>
                   <p className="text-gray-600">Ann Arbor, MI • Dec 2027</p>
                   <p className="text-gray-600 mt-1">GPA: 3.7/4.0</p>
@@ -186,7 +186,7 @@ const About = () => {
             <div>
               <h4 className="text-lg font-semibold text-gray-900 mb-4">Languages</h4>
               <div className="flex flex-wrap gap-2">
-                {['Python', 'C++', 'C', 'Assembly', 'Java', 'JavaScript/TypeScript', 'Swift', 'SQL', 'HTML', 'CSS'].map((lang) => (
+                {['Python', 'C++', 'C', 'Assembly', 'Java', 'JavaScript/TypeScript', 'Swift', 'SQL', 'HTML', 'CSS', 'Bash'].map((lang) => (
                   <span key={lang} className="px-3 py-1 text-sm bg-gray-100 text-gray-700 rounded-full">
                     {lang}
                   </span>
@@ -196,7 +196,7 @@ const About = () => {
             <div>
               <h4 className="text-lg font-semibold text-gray-900 mb-4">Frameworks & Libraries</h4>
               <div className="flex flex-wrap gap-2">
-                {['React', 'Next.js', 'Node.js', 'Angular', '.NET', 'Spark', 'PyTorch', 'React Native', 'Expo', 'Tailwind CSS'].map((framework) => (
+                {['React', 'Next.js', 'Node.js', 'Angular', '.NET', 'Spark', 'PyTorch', 'React Native', 'Expo', 'Tailwind CSS', 'Meson'].map((framework) => (
                   <span key={framework} className="px-3 py-1 text-sm bg-gray-100 text-gray-700 rounded-full">
                     {framework}
                   </span>
@@ -206,7 +206,7 @@ const About = () => {
             <div>
               <h4 className="text-lg font-semibold text-gray-900 mb-4">Developer Tools</h4>
               <div className="flex flex-wrap gap-2">
-                {['Git', 'GitHub', 'Xcode', 'VS Code', 'Firebase', 'Docker', 'AWS'].map((tool) => (
+                {['Git', 'GitHub', 'QEMU', 'KVM', 'Linux', 'GDB', 'Docker', 'AWS', 'VS Code', 'Vagrant', 'Xcode', 'Firebase'].map((tool) => (
                   <span key={tool} className="px-3 py-1 text-sm bg-gray-100 text-gray-700 rounded-full">
                     {tool}
                   </span>

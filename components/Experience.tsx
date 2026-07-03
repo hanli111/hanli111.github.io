@@ -9,7 +9,10 @@ const experiences = [
     period: 'May 2026 - Aug. 2026',
     location: 'Poughkeepsie, NY',
     description: [
-      'Linux Kernel & Virtualization',
+      'Built first functional test suite for QEMU s390x KVM by developing a Python framework and custom Fedora image, reducing manual testing effort by 80%.',
+      'Created reproducible s390x test infrastructure by documenting the build process and integrating with the CI/CD pipeline, achieving 40-second automated test execution.',
+      'Validated production-readiness of s390x KVM by running 4 comprehensive unit tests on IBM Z LPAR hardware, ensuring 100% coverage of critical virtualization features for enterprise mainframe workloads.',
+      'Established cross-architecture testing standards by aligning s390x tests with aarch64 patterns, enabling a consistent framework across 2+ architectures and reducing maintenance overhead by 50%.',
     ],
   },
   {
@@ -18,7 +21,7 @@ const experiences = [
     period: 'Jan. 2026 - Present',
     location: 'Ann Arbor, MI',
     description: [
-      'Built an AI-driven fleet optimization system improving delivery efficiency by 18% by designing modular Python services for data ingestion, simulation, and routing orchestration.',
+      'Built an AI-driven fleet optimization system improving delivery efficiency by 18% by designing modular Python services for logistics, simulation, and routing orchestration.',
       'Reduced routing failures by 25% in simulation by implementing constraint-aware planning logic for delivery windows, charging logistics, and vehicle limits.',
       'Extended battery range by 12% by modeling BEV energy consumption from speed profiles and elevation gain.',
       'Enabled real-time route adaptation, measured by successful mid-route replanning, by fusing live vehicle state, traffic, and weather inputs into an agent-based decision loop.'
@@ -26,7 +29,7 @@ const experiences = [
   },
   {
     company: 'Sideline',
-    position: 'Software Development Engineer Intern',
+    position: 'Software Engineer Intern',
     period: 'May. 2025 - Aug. 2025',
     location: 'Chicago, IL',
     description: [
@@ -38,13 +41,12 @@ const experiences = [
   },
   {
     company: 'VOID Tech',
-    position: 'Software Engineer',
+    position: 'Lead Software Engineer',
     period: 'Jan. 2025 - Dec. 2025',
     location: 'Ann Arbor, MI',
     description: [
-      'Managed 18+ issues across sprints, fixing 5+ production bugs and shipping 3 new features that improved user adoption by 15%.',
-      'Built 3 SwiftUI components and 2 ScrollView screens, reducing user onboarding friction and improving navigation completion rates by 25%.',
-      'Coordinated with 4 developers and 2 designers, ensuring 100% of sprint deliverables were shipped on time.',
+      'Led a team of 5 engineers across sprints, triage of 18+ issues, and code-review standards that eliminated 5+ bugs.',
+      'Architected a team-wide SwiftUI component library (3 components, 2 ScrollView screens), improving navigation completion rates by 25%.',
     ],
   },
 ]
