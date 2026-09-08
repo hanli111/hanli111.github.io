@@ -9,9 +9,9 @@ const skills = [
   { name: 'JavaScript/TypeScript', level: 85 },
   { name: 'React / Next.js', level: 85 },
   { name: 'Java', level: 80 },
+  { name: 'Go', level: 75 },
   { name: 'React Native', level: 75 },
   { name: 'Node.js', level: 75 },
-  { name: 'Swift / SwiftUI', level: 70 },
   { name: 'SQL', level: 70 },
 ]
 
@@ -33,9 +33,10 @@ const About = () => {
             About Me
           </h2>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-            I'm currently interning at IBM as a Software Engineer on the KVM
-            team, building scalable applications and improving user experiences.
-            Please reach out if you have any questions!
+            I'm a Software Engineer at Isuzu building AI-driven fleet
+            optimization systems, and I most recently interned at IBM on QEMU/KVM
+            for the s390x architecture. Please reach out if you have any
+            questions!
           </p>
         </motion.div>
 
@@ -91,7 +92,7 @@ const About = () => {
                 </a>
               </p>
               <p>
-                <span className="font-semibold">Location:</span> Chicago, IL
+                <span className="font-semibold">Location:</span> Ann Arbor, MI
               </p>
             </div>
           </motion.div>
@@ -186,7 +187,7 @@ const About = () => {
             <div>
               <h4 className="text-lg font-semibold text-gray-900 mb-4">Languages</h4>
               <div className="flex flex-wrap gap-2">
-                {['Python', 'C++', 'C', 'Assembly', 'Java', 'JavaScript/TypeScript', 'Swift', 'SQL', 'HTML', 'CSS', 'Bash'].map((lang) => (
+                {['Python', 'C++', 'C', 'Go', 'Assembly', 'Java', 'JavaScript/TypeScript', 'SQL', 'Bash/Shell Scripting', 'HTML', 'CSS'].map((lang) => (
                   <span key={lang} className="px-3 py-1 text-sm bg-gray-100 text-gray-700 rounded-full">
                     {lang}
                   </span>
@@ -196,7 +197,7 @@ const About = () => {
             <div>
               <h4 className="text-lg font-semibold text-gray-900 mb-4">Frameworks & Libraries</h4>
               <div className="flex flex-wrap gap-2">
-                {['React', 'Next.js', 'Node.js', 'Angular', '.NET', 'Spark', 'PyTorch', 'React Native', 'Expo', 'Tailwind CSS', 'Meson'].map((framework) => (
+                {['React', 'Next.js', 'Node.js', 'Angular', '.NET', 'Spark', 'PyTorch', 'Tailwind CSS', 'React Native', 'Meson Build System'].map((framework) => (
                   <span key={framework} className="px-3 py-1 text-sm bg-gray-100 text-gray-700 rounded-full">
                     {framework}
                   </span>
@@ -206,7 +207,7 @@ const About = () => {
             <div>
               <h4 className="text-lg font-semibold text-gray-900 mb-4">Developer Tools</h4>
               <div className="flex flex-wrap gap-2">
-                {['Git', 'GitHub', 'QEMU', 'KVM', 'Linux', 'GDB', 'Docker', 'AWS', 'VS Code', 'Vagrant', 'Xcode', 'Firebase'].map((tool) => (
+                {['Git', 'GitHub', 'QEMU', 'KVM', 'Linux (Fedora, Ubuntu)', 'GDB', 'Docker', 'AWS', 'VS Code', 'Firebase'].map((tool) => (
                   <span key={tool} className="px-3 py-1 text-sm bg-gray-100 text-gray-700 rounded-full">
                     {tool}
                   </span>

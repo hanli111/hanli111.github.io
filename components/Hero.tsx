@@ -38,8 +38,8 @@ const Hero = () => {
             transition={{ duration: 0.6, delay: 0.6 }}
             className="text-xl text-gray-600 mb-12 max-w-3xl mx-auto"
           >
-            I'm a Software Engineer with experience in distributed systems, operating systems, computer architecture, and machine learning. 
-            Currently pursuing my Computer Science degree at the University of Michigan.
+            I'm a Software Engineer with experience in operating systems, virtualization, distributed systems, and machine learning.
+            Currently building AI-driven fleet optimization at Isuzu while pursuing my Computer Science degree at the University of Michigan.
           </motion.p>
           <motion.div
             initial={{ opacity: 0, y: 20 }}

@@ -4,27 +4,27 @@ import { motion } from 'framer-motion'
 
 const experiences = [
   {
-    company: 'IBM',
-    position: 'Software Engineer Intern',
-    period: 'May 2026 - Aug. 2026',
-    location: 'Poughkeepsie, NY',
-    description: [
-      'Built first functional test suite for QEMU s390x KVM by developing a Python framework and custom Fedora image, reducing manual testing effort by 80%.',
-      'Created reproducible s390x test infrastructure by documenting the build process and integrating with the CI/CD pipeline, achieving 40-second automated test execution.',
-      'Validated production-readiness of s390x KVM by running 4 comprehensive unit tests on IBM Z LPAR hardware, ensuring 100% coverage of critical virtualization features for enterprise mainframe workloads.',
-      'Established cross-architecture testing standards by aligning s390x tests with aarch64 patterns, enabling a consistent framework across 2+ architectures and reducing maintenance overhead by 50%.',
-    ],
-  },
-  {
     company: 'Isuzu',
     position: 'Software Engineer',
     period: 'Jan. 2026 - Present',
     location: 'Ann Arbor, MI',
     description: [
-      'Built an AI-driven fleet optimization system improving delivery efficiency by 18% by designing modular Python services for logistics, simulation, and routing orchestration.',
+      'Built an AI-driven fleet optimization system improving delivery efficiency by 18% by designing modular Python services for data ingestion, simulation, and routing orchestration.',
       'Reduced routing failures by 25% in simulation by implementing constraint-aware planning logic for delivery windows, charging logistics, and vehicle limits.',
       'Extended battery range by 12% by modeling BEV energy consumption from speed profiles and elevation gain.',
-      'Enabled real-time route adaptation, measured by successful mid-route replanning, by fusing live vehicle state, traffic, and weather inputs into an agent-based decision loop.'
+      'Enabled real-time route adaptation, measured by successful mid-route replanning, by fusing live vehicle state, traffic, and weather inputs into an agent-based decision loop.',
+    ],
+  },
+  {
+    company: 'IBM',
+    position: 'Software Engineer Intern',
+    period: 'May. 2026 - Aug. 2026',
+    location: 'Poughkeepsie, NY',
+    description: [
+      "Expanded QEMU's s390x functional coverage from 0 to 30+ automated tests across 7 subsystems, bringing IBM Z coverage in key areas closer to parity with other architectures in CI.",
+      "Improved regression detection for s390x by integrating the new test suite into QEMU's Python/Meson-based CI pipeline, enabling issues to surface earlier before customer exposure.",
+      'Validated 4 critical virtualization workflow categories on IBM Z LPAR and nested guest environments, covering CSS/DIAG instructions, CCW/PCI devices, hotplug operations, and passthrough storage I/O integrity.',
+      'Established cross-architecture testing standards by aligning s390x tests with x86/aarch64 patterns, enabling a consistent framework across 2+ architectures and reducing maintenance overhead by 50%.',
     ],
   },
   {

@@ -182,7 +182,7 @@ const Contact = () => {
                 </div>
                 <div className="ml-4">
                   <p className="text-gray-700 font-semibold">Location</p>
-                  <p className="text-gray-600">Chicago, IL</p>
+                  <p className="text-gray-600">Ann Arbor, MI</p>
                 </div>
               </div>
 

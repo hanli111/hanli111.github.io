@@ -6,7 +6,7 @@ const inter = Inter({ subsets: ['latin'] })
 
 export const metadata: Metadata = {
   title: 'Han Li - Software Engineer',
-  description: 'Software Engineer specializing in iOS development, full-stack development, and building scalable applications. Currently at VOID Tech and pursuing Computer Science at University of Michigan.',
+  description: 'Software Engineer specializing in operating systems, virtualization, and full-stack development. Currently at Isuzu, previously an intern on QEMU/KVM at IBM, and pursuing Computer Science at the University of Michigan.',
 }
 
 export default function RootLayout({

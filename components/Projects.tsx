@@ -4,25 +4,25 @@ import { motion } from 'framer-motion'
 
 const projects = [
   {
-    title: 'Network File Server',
-    description:
-      'Architected a multi-threaded network file server handling concurrent client requests over TCP sockets, implementing a hierarchical file system with fine-grained reader/writer locking via Boost shared mutexes to maximize parallelism across reads and writes. Achieved zero race conditions across READBLOCK, WRITEBLOCK, CREATE, and DELETE operations by applying hand-over-hand locking during directory traversal, preventing time-of-check-to-time-of-use bugs under concurrent access.',
-    tech: 'C++20, Linux, Systems Programming',
-    period: 'Apr. 2026 - May 2026',
-  },
-  {
     title: 'OS Virtual Memory Pager',
     description:
-      'Engineered a virtual memory pager managing 3,000+ page mappings across concurrent processes, achieving 100% address space isolation via single-level page tables and a custom MMU interface. Reduced disk I/O operations by 40% by implementing a clock eviction algorithm with lazy write-back, flushing only dirty pages to swap or file-backed storage. Cut memory duplication overhead by 60% during fork() by designing a copy-on-write sharing system, deferring physical page copies until first write across child processes.',
+      'Engineered a virtual memory pager managing 1,000+ page mappings across concurrent processes, achieving 100% address space isolation via single-level page tables and a custom MMU interface. Reduced disk I/O operations by 40% by implementing a clock eviction algorithm with lazy write-back, flushing only dirty pages to swap or file-backed storage.',
     tech: 'C++20, Linux, Systems Programming',
     period: 'Feb. 2026 - Apr. 2026',
   },
   {
     title: 'Thread Library',
     description:
-      'Built a preemptive thread scheduler supporting 4+ concurrent CPUs by implementing context switching, reducing average thread wakeup latency by 35% over busy-wait alternatives. Guaranteed 0% starvation via 100% atomic synchronization for shared queues, using a FIFO-ordered mutex and CV system with precise interrupt-guarded state transitions across all scheduling queues.',
+      'Built a preemptive thread scheduler supporting 4+ concurrent CPUs by implementing context switching, reducing average thread wakeup latency by 35% over busy-wait alternatives. Eliminated 100% of spurious wakeups in condition variable waits by designing a FIFO-ordered mutex and CV system with precise interrupt-guarded state transitions across all scheduling queues.',
     tech: 'C++20, Linux, Multithreading',
     period: 'Dec. 2025 - Feb. 2026',
+  },
+  {
+    title: 'Network File Server',
+    description:
+      'Architected a multi-threaded network file server handling concurrent client requests over TCP sockets, implementing a hierarchical file system with fine-grained reader/writer locking via Boost shared mutexes to maximize parallelism across reads and writes. Achieved zero race conditions across READBLOCK, WRITEBLOCK, CREATE, and DELETE operations by applying hand-over-hand locking during directory traversal, preventing time-of-check-to-time-of-use bugs under concurrent access.',
+    tech: 'C++20, Linux, Systems Programming',
+    period: 'Apr. 2026 - May 2026',
   },
   {
     title: 'Park Swift (Parking Reservation App)',
