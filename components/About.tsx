@@ -6,13 +6,13 @@ const skills = [
   { name: 'C++', level: 95 },
   { name: 'Python', level: 90 },
   { name: 'C', level: 90 },
+  { name: 'Go', level: 90 },
   { name: 'JavaScript/TypeScript', level: 85 },
   { name: 'React / Next.js', level: 85 },
   { name: 'Java', level: 80 },
-  { name: 'Go', level: 75 },
   { name: 'React Native', level: 75 },
   { name: 'Node.js', level: 75 },
-  { name: 'SQL', level: 70 },
+  { name: 'SQL', level: 75 },
 ]
 
 const About = () => {
@@ -146,7 +146,7 @@ const About = () => {
                   <p className="text-primary-600 font-semibold">
                     University of Michigan, College of Engineering
                   </p>
-                  <p className="text-gray-600">Ann Arbor, MI • Dec 2027</p>
+                  <p className="text-gray-600">Ann Arbor, MI • May 2028</p>
                   <p className="text-gray-600 mt-1">GPA: 3.7/4.0</p>
                 </div>
               </div>

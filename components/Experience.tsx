@@ -4,6 +4,13 @@ import { motion } from 'framer-motion'
 
 const experiences = [
   {
+    company: 'Atoms',
+    position: 'Software Engineer Intern',
+    period: 'Jan. 2027 - Apr. 2027',
+    location: 'Mountain View, CA',
+    description: ['Incoming January 2027'],
+  },
+  {
     company: 'Isuzu',
     position: 'Software Engineer',
     period: 'Jan. 2026 - Present',
@@ -37,16 +44,6 @@ const experiences = [
       'Built reusable iOS UI components (boost icons, animated overlays, modals), reducing boost-related development time and achieving UI load times under 250ms.',
       'Implemented key API endpoints for post boosting, ensuring API calls complete within 2 seconds and accelerating front-end development by 40%.',
       'Leveraged CI/CD pipelines, Git, and monitoring tools (Cocoa Sentry) to maintain service availability and ensure production readiness.',
-    ],
-  },
-  {
-    company: 'VOID Tech',
-    position: 'Lead Software Engineer',
-    period: 'Jan. 2025 - Dec. 2025',
-    location: 'Ann Arbor, MI',
-    description: [
-      'Led a team of 5 engineers across sprints, triage of 18+ issues, and code-review standards that eliminated 5+ bugs.',
-      'Architected a team-wide SwiftUI component library (3 components, 2 ScrollView screens), improving navigation completion rates by 25%.',
     ],
   },
 ]
